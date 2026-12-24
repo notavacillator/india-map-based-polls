@@ -1,0 +1,14 @@
+:root{color-scheme:dark}*{box-sizing:border-box}[hidden]{display:none!important}
+html,body{margin:0;height:100%}body{display:flex;flex-direction:column;background:#0f1626;color:#e8ecf5;font:16px system-ui,sans-serif}
+main,footer{width:100%;max-width:480px;margin:0 auto;padding:0 16px}main{flex:1;min-height:0;overflow:auto;padding-bottom:16px}
+label{display:block;margin:20px 0 8px;font-size:13px;color:#8e99ad}
+input,button{font:inherit;color:inherit}
+.field{display:flex;align-items:center;width:100%;min-height:50px;padding:0 14px;background:#172033;border:1px solid #2c3854;border-radius:12px}
+.field input{flex:1;min-width:0;background:none;border:0;outline:0;padding:12px 0}
+div.field{gap:12px;margin-top:10px}
+.dot{width:26px;height:26px;flex:none;border:0;border-radius:50%;padding:0;cursor:pointer}
+.pal{display:grid;grid-template-columns:repeat(6,1fr);justify-items:center;gap:12px;padding:12px 0}.pal .dot{width:34px;height:34px}
+#dur{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+#dur button{padding:11px 0;background:#172033;border:1px solid #2c3854;border-radius:12px}#dur button.on{background:#238a8d}
+footer{padding-top:10px;padding-bottom:16px;border-top:1px solid #2c3854}#msg{margin:0 0 8px;color:#f0a0a0}#msg:empty{display:none}
+#go{width:100%;padding:14px;background:#238a8d;border:0;border-radius:24px;font-weight:600}

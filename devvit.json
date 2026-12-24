@@ -1,0 +1,60 @@
+{
+  "$schema": "https://developers.reddit.com/schema/config-file.v1.json",
+  "name": "india-map-based-poll",
+  "post": {
+    "dir": "dist/client",
+    "entrypoints": {
+      "default": {
+        "entry": "index.html",
+        "height": "tall"
+      },
+      "create": {
+        "entry": "create.html"
+      }
+    }
+  },
+  "server": {
+    "dir": "dist/server",
+    "entry": "index.cjs"
+  },
+  "permissions": {
+    "reddit": {
+      "scope": "user",
+      "asUser": [
+        "SUBMIT_POST"
+      ]
+    },
+    "redis": true
+  },
+  "menu": {
+    "items": [
+      {
+        "label": "Add a \"Create a poll\" post",
+        "location": "subreddit",
+        "forUserType": "moderator",
+        "endpoint": "/internal/menu/new-poll"
+      }
+    ]
+  },
+  "scripts": {
+    "dev": "vite build --watch",
+    "build": "vite build"
+  },
+  "triggers": {
+    "onPostDelete": "/internal/triggers/post-delete"
+  },
+  "settings": {
+    "subreddit": {
+      "allowUserPolls": {
+        "type": "boolean",
+        "label": "Allow users to create polls",
+        "defaultValue": true
+      },
+      "dailyLimit": {
+        "type": "number",
+        "label": "Polls per user per day",
+        "defaultValue": 3
+      }
+    }
+  }
+}

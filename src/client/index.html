@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="stylesheet" href="style.css"></head>
+<body>
+<header><b id="total"></b><nav id="tabs"></nav><span id="time"></span><button id="add" aria-label="Create a poll">＋</button></header>
+<main id="start" hidden><h2>Ask India something</h2><p>Make a poll and see how each state answers.</p><button id="make" class="primary">Create a poll</button></main>
+<main id="vote" hidden>
+  <div id="choices"></div>
+  <label id="from">Voting from <select id="state" aria-label="Your home state"></select></label>
+  <button id="go" class="primary">Vote</button>
+  <button id="see" class="link">See results</button>
+</main>
+<main id="results" hidden>
+  <div id="bar"></div>
+  <div id="legend"></div>
+  <div id="stage">
+    <svg id="map" viewBox="-4 -4 362 408" role="img" aria-label="Poll results map of India"></svg>
+    <div id="grid"></div>
+    <select id="find" aria-label="Find a state"></select>
+    <div id="modes"></div>
+    <div id="zoom"><button data-z="0.8">−</button><button data-z="0">⌖</button><button data-z="1.25">+</button></div>
+    <div id="pan"><span></span><button data-p="0,-1">▲</button><span></span><button data-p="-1,0">◀</button><span></span><button data-p="1,0">▶</button><span></span><button data-p="0,1">▼</button></div>
+  </div>
+  <button id="back" class="link">Vote</button>
+</main>
+<div id="card" hidden></div>
+<p id="msg" aria-live="polite">Loading poll</p>
+<script type="module" src="app.ts"></script>
+</body></html>
